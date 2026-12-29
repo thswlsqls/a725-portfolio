@@ -11,12 +11,12 @@
 <rect width="1600" height="900" fill="#fff"/>
 
 <rect class="z" x="24" y="24" width="1552" height="500" rx="18"/>
-<text class="h" x="48" y="62">플랫폼: 말을 앱으로 만드는 곳</text>
+<text class="h" x="48" y="62">플랫폼: 요구사항을 앱으로 완성하는 곳</text>
 
 <rect class="b" x="48" y="190" width="220" height="130" rx="12"/>
 <text class="t" x="158" y="242" text-anchor="middle">웹 스튜디오</text>
 <text class="s" x="158" y="280" text-anchor="middle">Next.js</text>
-<text class="l" x="158" y="172" text-anchor="middle">사장님이 대화·승인</text>
+<text class="l" x="158" y="172" text-anchor="middle">사용자가 확인·승인</text>
 
 <rect class="b" x="400" y="150" width="320" height="210" rx="12"/>
 <text class="t" x="560" y="196" text-anchor="middle">core-api</text>
