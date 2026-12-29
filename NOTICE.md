@@ -6,6 +6,6 @@ Copyright (c) 2026. All rights reserved.
 
 `backend-java/gradlew`, `gradlew.bat`, `gradle/wrapper`는 Gradle의 파일이며 Apache License 2.0을 따릅니다.
 
-`docs/images/design-planned.png`의 예시 상품 사진은 [Unsplash 라이선스](https://unsplash.com/license) 사진입니다: 스탠드([Sydney Moore](https://unsplash.com/photos/Y65DyAfdbHw)), 찻잔([Elena Leya](https://unsplash.com/photos/orRZGS7Feis)), 창가 의자([@katranos](https://unsplash.com/photos/PykCR7AajYc)).
+`docs/images/design-planned.png`와 `screen-styles.webp`의 예시 사진은 [Unsplash 라이선스](https://unsplash.com/license) 사진입니다: 스탠드([Sydney Moore](https://unsplash.com/photos/Y65DyAfdbHw)), 찻잔([Elena Leya](https://unsplash.com/photos/orRZGS7Feis)), 창가 의자([@katranos](https://unsplash.com/photos/PykCR7AajYc)), 반죽([Skyler Ewing](https://unsplash.com/photos/2uiZDQYTHBM)), 아침 햇빛([Aimee Giles](https://unsplash.com/photos/u1QfqxhsrXQ)), 기타([@paolanunesfoto](https://unsplash.com/photos/XtH-Cyu4ix8)).
 
 AWS 아이콘은 Amazon Web Services의 것이며, 구성을 설명하려고 썼습니다.
