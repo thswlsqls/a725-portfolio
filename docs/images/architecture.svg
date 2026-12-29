@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" role="img" aria-label="A725 구성도">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a16207"/></marker>
+</defs>
+<style>
+.b{fill:#fff;stroke:#9ca3af;stroke-width:2}.k{fill:#fef9e7;stroke:#a16207;stroke-width:3}.z{fill:#f6f7f9;stroke:#d1d5db;stroke-width:2}
+.t{font-size:27px;font-weight:700;fill:#111827}.s{font-size:21px;fill:#374151}.h{font-size:23px;font-weight:700;fill:#4b5563}.l{font-size:20px;fill:#374151}
+.e{stroke:#4b5563;stroke-width:2.5;fill:none;marker-end:url(#a)}.eg{stroke:#a16207;stroke-width:3;fill:none;marker-end:url(#g)}
+</style>
+<rect width="1600" height="900" fill="#fff"/>
+
+<rect class="z" x="24" y="24" width="1552" height="500" rx="18"/>
+<text class="h" x="48" y="62">플랫폼: 말을 앱으로 만드는 곳</text>
+
+<rect class="b" x="48" y="190" width="220" height="130" rx="12"/>
+<text class="t" x="158" y="242" text-anchor="middle">웹 스튜디오</text>
+<text class="s" x="158" y="280" text-anchor="middle">Next.js</text>
+<text class="l" x="158" y="172" text-anchor="middle">사장님이 대화·승인</text>
+
+<rect class="b" x="400" y="150" width="320" height="210" rx="12"/>
+<text class="t" x="560" y="196" text-anchor="middle">core-api</text>
+<text class="s" x="560" y="230" text-anchor="middle">Java 25 · Spring Boot 4</text>
+<text class="s" x="560" y="272" text-anchor="middle">기획 문서 · 확인 질문</text>
+<text class="s" x="560" y="302" text-anchor="middle">승인 · 작업 상태</text>
+<text class="s" x="560" y="332" text-anchor="middle">AI 사용 한도</text>
+
+<rect class="b" x="900" y="84" width="300" height="118" rx="12"/>
+<text class="t" x="1050" y="130" text-anchor="middle">agent-worker</text>
+<text class="s" x="1050" y="168" text-anchor="middle">TypeScript · AI 단계</text>
+<rect class="b" x="1340" y="98" width="210" height="90" rx="12"/>
+<text class="t" x="1445" y="152" text-anchor="middle">AI 모델</text>
+
+<rect class="b" x="900" y="380" width="300" height="118" rx="12"/>
+<text class="t" x="1050" y="426" text-anchor="middle">job-worker</text>
+<text class="s" x="1050" y="464" text-anchor="middle">Java · 검증·미리보기 단계</text>
+<rect class="b" x="1340" y="380" width="210" height="118" rx="12"/>
+<text class="t" x="1445" y="426" text-anchor="middle">격리 실행기</text>
+<text class="s" x="1445" y="464" text-anchor="middle">빌드·시험</text>
+
+<rect class="k" x="400" y="404" width="320" height="100" rx="12"/>
+<text class="t" x="560" y="444" text-anchor="middle">PostgreSQL</text>
+<text class="s" x="560" y="480" text-anchor="middle">작업 임대 · 조직별 행 보안</text>
+
+<path class="e" d="M268 255H396"/>
+<path class="e" d="M900 143H810V215H724"/>
+<text class="l" x="822" y="236">작업 받기·결과 보고</text>
+<path class="e" d="M1200 143H1336"/>
+<path class="e" d="M560 360V400"/>
+<path class="eg" d="M900 440H724"/>
+<text class="l" x="810" y="426" text-anchor="middle">작업 임대</text>
+<path class="e" d="M1200 439H1336"/>
+
+<path class="e" d="M1445 498V620H1000"/>
+<text class="l" x="1428" y="606" text-anchor="end">검증을 통과한 앱</text>
+
+<rect class="z" x="24" y="560" width="1552" height="316" rx="18" fill-opacity="0"/>
+<text class="h" x="48" y="598">만들어진 앱: 손님이 쓰는 곳</text>
+
+<rect class="b" x="48" y="668" width="220" height="130" rx="12"/>
+<text class="t" x="158" y="742" text-anchor="middle">손님</text>
+
+<rect class="b" x="400" y="604" width="596" height="92" rx="12"/>
+<text class="t" x="698" y="642" text-anchor="middle">앱 화면과 데이터 (AI가 쓴 코드)</text>
+<text class="s" x="698" y="676" text-anchor="middle">금액 없이 “무엇을 파는지”만 선언한다</text>
+
+<rect class="k" x="400" y="764" width="596" height="92" rx="12"/>
+<text class="t" x="698" y="802" text-anchor="middle">결제 블록 (플랫폼이 쥔 코드)</text>
+<text class="s" x="698" y="836" text-anchor="middle">금액 계산 · 승인 · 웹훅 재조회 · 장부</text>
+
+<rect class="b" x="1300" y="764" width="250" height="92" rx="12"/>
+<text class="t" x="1425" y="819" text-anchor="middle">결제사</text>
+
+<path class="e" d="M268 710H330V650H396"/>
+<path class="e" d="M268 756H330V810H396"/>
+<path class="eg" d="M698 696V760"/>
+<text class="l" x="716" y="736">상품과 수량만 보낸다</text>
+<path class="eg" d="M996 796H1296"/>
+<text class="l" x="1146" y="784" text-anchor="middle">서버가 정한 금액으로 승인</text>
+<path class="e" d="M1300 832H1000"/>
+<text class="l" x="1146" y="862" text-anchor="middle">웹훅</text>
+</svg>
